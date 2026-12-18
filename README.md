@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Purple Merit — Figma UI Assignment
 
-## Getting Started
+A pixel-accurate Next.js (App Router) implementation of the provided Figma design, built with TypeScript, Tailwind CSS, shadcn/ui, and Lucide Icons.
 
-First, run the development server:
+---
+
+## 📋 Assignment Overview
+
+| Item | Details |
+|---|---|
+| **Company** | Purple Merit |
+| **Task** | Convert the provided Figma UI screens into a functional, responsive Next.js application |
+| **Stack** | Next.js 14+ (App Router), TypeScript, Tailwind CSS, shadcn/ui, Lucide Icons |
+| **Deliverables** | Complete source code and successful production build |
+
+## 🎨 Figma Design
+
+**Figma File:** [View Design](https://www.figma.com/design/YdyFaMZAga19l4V4gWkBpF/Assignment?node-id=3-6954&t=l4sV2fgCLJOFF98f-0)
+
+### Screens Implemented
+
+1. Bookings Overview
+2. Main Bookings (Requests, Upcoming, and Right Sidebar Cards)
+3. Bookings Availability (Weekly Hours, Unavailable Dates, and Booking Rules)
+4. Request Detail Drawer
+5. Decline Request Modal
+6. Save Changes Modal
+7. Call Notification Popup (Frequent Cycling)
+8. Saved Toast Notification (with Undo)
+
+---
+
+## 🚀 Getting Started
+
+### 1. Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js **18.17+**
+- npm **9+** (or pnpm / yarn)
+- Git
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/<your-username>/purple-merit-figma-assignment.git
+
+cd purple-merit-figma-assignment
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏗️ Production Build
 
-## Learn More
+### 1. Create a Production Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This command compiles and optimizes the application for production.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### 2. Run the Production Server
 
-## Deploy on Vercel
+After a successful build, start the production server:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Open [http://localhost:3000](http://localhost:3000) to view the production version.
+
+### 3. Build Verification
+
+The project should pass the following checks:
+
+```bash
+npm run build
+```
+
+- No TypeScript compilation errors.
+- No Next.js build errors.
+- Production build completes successfully.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Next.js** – React framework with App Router.
+- **TypeScript** – Type safety.
+- **Tailwind CSS** – Utility-first styling.
+- **shadcn/ui** – Reusable UI components.
+- **Lucide React** – Icons.
+
+---
+
+## 📦 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Start development server |
+| `npm run build` | Generate optimized production build |
+| `npm run start` | Start production server |
+| `npm run lint` | Run ESLint (if configured) |
+
+---
+
+## 📄 License
+
+This project was created as part of the Purple Merit UI development assignment.
