@@ -43,7 +43,7 @@ Make sure you have the following installed:
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/purple-merit-figma-assignment.git
+git clone https://github.com/SanjayMahato01/purple-merit-figma-assignment.git
 
 cd purple-merit-figma-assignment
 ```
